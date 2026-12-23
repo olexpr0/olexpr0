@@ -149,16 +149,16 @@ def clipdef(w, h):
 
 def banner():
     W, H = 1200, 340
-    lines = ["full-stack developer", "builds agents that do the boring part", "writing a blockchain in Rust"]
+    lines = ["full-stack developer", "builds agents that do the boring part", "writing a blockchain in Rust", "SMM and UGC creator"]
     cw = 15.6  # char width at font-size 26
-    DUR = 15
+    DUR = 20
     typed, clips = [], []
     for i, line in enumerate(lines):
         full = (len(line) + 2) * cw
-        t0 = i / 3
-        pts = [(0, 0), (t0, 0), (t0 + 0.07, full), (t0 + 0.29, full), (t0 + 0.31, 0)]
+        t0 = i / len(lines)
+        pts = [(0, 0), (t0, 0), (t0 + 0.05, full), (t0 + 0.21, full), (t0 + 0.23, 0)]
         if i == 0:
-            pts = [(0, 0), (0.07, full), (0.29, full), (0.31, 0)]
+            pts = [(0, 0), (0.05, full), (0.21, full), (0.23, 0)]
         clips.append(
             f'<clipPath id="ty{i}"><rect x="48" y="196" height="40" width="0">{animate("width", pts, DUR)}</rect></clipPath>'
         )
@@ -194,7 +194,7 @@ def banner():
     )
 
     return (
-        head(W, H, "Alex Blitz", "Animated banner: Alex Blitz, full-stack developer building agents and automation.")
+        head(W, H, "Alex Blitz", "Animated banner: Alex Blitz, full-stack developer building agents and automation, SMM and UGC creator.")
         + f"<defs>{COMMON_DEFS}{clipdef(W, H)}{''.join(clips)}</defs>"
         + frame(W, H)
         + f'<circle cx="985" cy="170" r="260" fill="url(#aura)">{animate("opacity", [(0, .55), (.5, 1), (1, .55)], 6)}</circle>'
@@ -206,7 +206,7 @@ def banner():
         + f'<text x="48" y="156" font-size="88" font-weight="800" letter-spacing="4" fill="{TEXT}">ALEX BLITZ</text>'
         + "".join(typed)
         + f'<text x="48" y="294" font-size="13" fill="{DIM}" letter-spacing="1">github.com/{USER}  ·  alexblitz.vercel.app</text>'
-        + f'<text x="48" y="314" font-size="13" fill="{DIM}">react · typescript · node · python · go · linux</text>'
+        + f'<text x="48" y="314" font-size="13" fill="{DIM}">react · typescript · node · python · go · linux · smm · ugc</text>'
         + rings
         + "</g></svg>"
     )

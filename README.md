@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Alex Blitz, full-stack developer" width="100%" />
+<img src="assets/banner.svg" alt="Alex Blitz, full-stack developer, SMM and UGC creator" width="100%" />
 
 </div>
 
@@ -8,7 +8,7 @@ I'm Alex Blitz, a student developer in Poland. I build front ends in React, Type
 
 The part I like best comes after the code ships. I build AI agents and bots that read data, move it, make a decision and report back, so nobody has to do it by hand. Some of my websites are live for real clients. On the side I make trading bots, Flipper Zero apps and an AI video pipeline.
 
-I also do social media marketing and create UGC. My ads made a hotel brand better known and brought it more leads, and those leads turned into bookings.
+I also do social media marketing (SMM) and work as a UGC creator. My ads made a hotel brand better known and brought it more leads, and those leads turned into bookings.
 
 Right now I'm writing a blockchain from scratch in Rust. I'm also learning Flutter, React Native, C++, MongoDB and Redis.
 
