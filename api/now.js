@@ -54,7 +54,7 @@ function render() {
     `<rect x="${ax - barW / 2}" y="${ay + 70}" width="0" height="3" rx="1.5" fill="${LIME}">` +
     `<animate attributeName="width" from="0" to="${barW}" dur="60s" begin="-${s}s" repeatCount="indefinite"/></rect>`;
 
-  const learning = ["Rust", "C++", "Kotlin", "React Native", "MongoDB", "Redis"];
+  const learning = ["Flutter", "React Native", "C++", "MongoDB", "Redis"];
   const chips = learning.map((n, i) => {
     const x = 800 + (i % 2) * 175, y = 78 + Math.floor(i / 2) * 44;
     return `<rect x="${x}" y="${y}" width="160" height="34" rx="17" fill="${PANEL}" stroke="${ORANGE}" stroke-dasharray="4 4" stroke-opacity=".8"/>` +

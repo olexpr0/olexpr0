@@ -422,9 +422,9 @@ def orbit():
     W, H = 1200, 600
     cx, cy = 600, 300
     tiers = [
-        (118, 70, False, ["React", "TypeScript", "Next.js", "Node.js", "Python", "Go"]),
-        (192, -110, False, ["PostgreSQL", "MySQL", "FastAPI", "Django", "NestJS", "Express", "Linux", "PHP"]),
-        (262, 150, True, ["Rust", "C++", "Kotlin", "React Native", "MongoDB", "Redis"]),
+        (118, 70, False, ["React", "TypeScript", "Next.js", "Node.js", "Python", "Go", "Rust"]),
+        (192, -110, False, ["PostgreSQL", "MySQL", "FastAPI", "Django", "NestJS", "Express", "C#", "Kotlin", "Linux", "PHP"]),
+        (262, 150, True, ["Flutter", "React Native", "C++", "MongoDB", "Redis"]),
     ]
     out = []
     for r, dur, learning, items in tiers:
@@ -535,7 +535,7 @@ def now_card():
         f'<rect x="440" y="186" width="0" height="4" rx="2" fill="{LIME}" filter="url(#glow)">{animate("width", [(0, 0), (.8, 180), (1, 180)], 6)}</rect>'
         f'<text x="440" y="214" font-size="12" fill="{DIM}">3 of 7 milestones done</text>'
     )
-    learning = ["Rust", "C++", "Kotlin", "React Native", "MongoDB", "Redis"]
+    learning = ["Flutter", "React Native", "C++", "MongoDB", "Redis"]
     chips, y = [], 82
     for i, n in enumerate(learning):
         x = 800 + (i % 2) * 175

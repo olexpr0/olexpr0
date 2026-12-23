@@ -4,11 +4,13 @@
 
 </div>
 
-I'm Alex Blitz, a student developer in Poland. I build front ends in React, TypeScript and Next.js, and APIs in Node.js, Python, Go and PHP. Day to day I work with MySQL, PostgreSQL, SQL Server and Linux.
+I'm Alex Blitz, a student developer in Poland. I build front ends in React, TypeScript and Next.js, and APIs in Node.js, Python, Go, C# and PHP. I also write Rust and Kotlin. Day to day I work with MySQL, PostgreSQL, SQL Server and Linux.
 
 The part I like best comes after the code ships. I build AI agents and bots that read data, move it, make a decision and report back, so nobody has to do it by hand. Some of my websites are live for real clients. On the side I make trading bots, Flipper Zero apps and an AI video pipeline.
 
-Right now I'm writing a blockchain from scratch in Rust. I'm also learning C++, Kotlin, MongoDB and Redis.
+I also do social media marketing and create UGC. My ads made a hotel brand better known and brought it more leads, and those leads turned into bookings.
+
+Right now I'm writing a blockchain from scratch in Rust. I'm also learning Flutter, React Native, C++, MongoDB and Redis.
 
 <div align="center">
 

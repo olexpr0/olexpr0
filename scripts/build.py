@@ -216,11 +216,12 @@ def banner():
 
 def stack():
     W, H = 1200, 168
-    row1 = ["React", "TypeScript", "Next.js", "Node.js", "Express", "NestJS", "FastAPI", "Django", "Go", "PHP",
+    row1 = ["React", "TypeScript", "Next.js", "Node.js", "Express", "NestJS", "FastAPI", "Django", "Go", "C#", "Rust", "Kotlin", "PHP",
             "PostgreSQL", "MySQL", "SQL Server", "Python", "Linux", "Bash"]
     row2 = [("AI agents", 0), ("Hermes Agent", 0), ("OpenClaw", 0), ("workflow bots", 0), ("trading bots", 0),
             ("Flipper Zero", 0), ("firmware", 0), ("AI video pipeline", 0),
-            ("Rust", 1), ("C++", 1), ("Kotlin", 1), ("React Native", 1), ("MongoDB", 1), ("Redis", 1)]
+            ("social media marketing", 0), ("UGC", 0),
+            ("Flutter", 1), ("React Native", 1), ("C++", 1), ("MongoDB", 1), ("Redis", 1)]
 
     def chips(items, y):
         x, out = 0, []
